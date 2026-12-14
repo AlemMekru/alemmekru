@@ -1,44 +1,82 @@
+
 # Hi, I'm Alem Mekru 👋
 
-**PhD Researcher in Applied AI | MSc in AI | Senior Software Engineer**
+**Senior Software Engineer | PhD Researcher in Applied AI | MSc in AI**
 
-**Machine Learning • LLMs • RAG Systems • Explainable AI**
+**Agentic AI • Multilingual AI • LLMs • NLP • Enterprise Software Engineering**
 
-I am a senior software engineer and applied AI researcher with 20 years of experience designing and building enterprise software systems. My current work focuses on machine learning, large language models, retrieval-augmented generation, explainable AI, and decision-support systems.
+I am a senior software engineer and applied AI researcher based in Canada, with 20+ years of experience spanning enterprise software engineering, intelligent systems, backend architecture, SaaS platforms, and technology innovation.
 
-I am particularly interested in building practical, responsible, and transparent AI systems that connect research with real-world needs.
-
----
-
-## Research and Professional Interests
-
-* Artificial Intelligence and Machine Learning
-* Large Language Models
-* Retrieval-Augmented Generation
-* Natural Language Processing
-* Explainable and Responsible AI
-* AI Decision-Support Systems
-* AI Software Systems
-* Educational Technology and AI
-* Cloud-Based AI Infrastructure
+My work bridges established software engineering principles with emerging artificial intelligence capabilities, with particular emphasis on reliable, scalable, and production-oriented intelligent systems.
 
 ---
 
-## Featured Projects
+## 🌍 Beyond English — The Next Frontier of Artificial Intelligence
 
-### RentShield Canada
+Artificial intelligence is transforming humanity, yet its capabilities remain unevenly distributed across the world's linguistic and cultural communities.
 
-An AI-powered decision-support platform for the Canadian rental housing market.
+My doctoral research explores the next frontier of AI: enabling intelligent and autonomous systems to transcend linguistic and cultural boundaries, particularly across low-resource and underrepresented languages.
+
+### Research Interests
+
+- Multilingual AI and Low-Resource NLP
+- Agentic AI and Multi-Agent Systems
+- Multilingual Foundation Models
+- Cross-Lingual Intelligence
+- Data-Efficient Learning
+- AI Evaluation and Reliability
+- Speech Intelligence
+- Cultural and Linguistic Alignment
+- Trustworthy and Explainable AI
+- Human-Centered Artificial Intelligence
+
+### Research Vision
+
+> A future where no language is too small, no culture is invisible, and no community is left behind by artificial intelligence.
+
+---
+
+## 🚀 Featured Projects
+
+### Small Data. Big Voice.
+
+An experimental multilingual AI evaluation platform exploring the capabilities and limitations of modern foundation models across underrepresented languages.
 
 **Highlights**
 
-* DistilBERT-based rental risk classification
-* Housing-stress prediction using machine learning
-* Explainable recommendations
-* Canadian rental-market analysis
-* Human-in-the-loop decision support
+- Multilingual LLM evaluation
+- Speech recognition and transcription evaluation
+- Semantic and linguistic accuracy assessment
+- Cultural and contextual alignment
+- Human-in-the-loop evaluation
+- Structured evaluation data and JSONL export
+- Low-resource language intelligence
 
-[View repository](https://github.com/AlemMekru/Project7_Integrative_Industry_Synthesis)
+**Research motivation:** Investigating how smaller, high-quality, human-validated datasets can contribute to more reliable and inclusive AI systems.
+
+---
+
+### Community Digital Twin — Burnaby Digital Twin
+
+A research and engineering platform exploring AI-driven, explainable, and interoperable decision intelligence for smart communities.
+
+Burnaby, British Columbia, Canada serves as the initial real-world case study.
+
+**Highlights**
+
+- Municipal open-data integration
+- Integration of 4,804 authoritative street features
+- Geospatial data engineering
+- Interactive 3D city visualization
+- Digital-twin domain modeling
+- Automated data validation and testing
+- AWS cloud deployment and automated CI/CD
+
+**Research directions:** Predictive analytics, scenario simulation, agentic decision support, explainability, and cross-community interoperability.
+
+🌐 [Live Platform](https://burnabydigitaltwin.ca)
+
+[View repository](https://github.com/AlemMekru/community-digital-twin)
 
 ---
 
@@ -48,14 +86,30 @@ A decoder-only Transformer language model developed from scratch using official 
 
 **Highlights**
 
-* Custom language-model architecture and training pipeline
-* Byte-level BPE tokenization
-* Training corpus based on official Canadian government data
-* Transparent and reproducible development process
-* Planned bilingual English and French support
-* End-to-end language-model engineering
+- Custom Transformer architecture and training pipeline
+- Byte-level BPE tokenization
+- Training corpus based on official Canadian government data
+- Transparent and reproducible development
+- Planned bilingual English and French support
+- End-to-end language-model engineering
 
 [View repository](https://github.com/AlemMekru/CanGovLM)
+
+---
+
+### RentShield Canada
+
+An AI-powered decision-support platform for the Canadian rental housing market.
+
+**Highlights**
+
+- DistilBERT-based rental risk classification
+- Housing-stress prediction using machine learning
+- Explainable recommendations
+- Canadian rental-market analysis
+- Human-in-the-loop decision support
+
+[View repository](https://github.com/AlemMekru/Project7_Integrative_Industry_Synthesis)
 
 ---
 
@@ -65,56 +119,64 @@ A retrieval-augmented generation system for querying NASA mission transcripts us
 
 **Highlights**
 
-* Semantic search and vector retrieval
-* Context-aware document retrieval
-* LLM-powered question answering
-* Knowledge-grounded responses
-* Practical RAG architecture
+- Semantic search and vector retrieval
+- Context-aware document retrieval
+- LLM-powered question answering
+- Knowledge-grounded responses
+- Enterprise-relevant RAG architecture
 
 [View repository](https://github.com/AlemMekru/nasa-rag-system)
 
 ---
 
-## Technical Skills
+## 🛠 Technical Expertise
 
-### AI and Machine Learning
+### Artificial Intelligence and Machine Learning
 
-* Python, PyTorch and Scikit-learn
-* Transformers and DistilBERT
-* Large Language Models
-* Retrieval-Augmented Generation
-* Natural Language Processing
-* Explainable AI
-* Prompt engineering and evaluation
+- Agentic AI and Multi-Agent Systems
+- Multilingual AI and Natural Language Processing
+- Large Language Models and Foundation Models
+- Retrieval-Augmented Generation (RAG)
+- Model Context Protocol (MCP)
+- Agent Orchestration
+- Python, PyTorch and Scikit-learn
+- Transformers and DistilBERT
+- AI Evaluation and Explainability
+- Trustworthy and Responsible AI
 
-### Software Engineering
+### Enterprise Software Engineering
 
-* C#, Python, JavaScript and SQL
-* ASP.NET, React and Next.js
-* REST API design and integration
-* Enterprise application architecture
-* Software analysis, design and documentation
+- C#, .NET and ASP.NET
+- Python and FastAPI
+- JavaScript and TypeScript
+- React and Next.js
+- SQL and Microsoft SQL Server
+- REST APIs and System Integration
+- Enterprise Application Architecture
+- Backend Engineering and SaaS Development
+- Software Design, Testing and Documentation
 
-### Cloud and Data
+### Cloud and AI Infrastructure
 
-* Azure OpenAI
-* Microsoft SQL Server
-* MongoDB
-* Cloud-based AI services
+- Microsoft Azure AI and Microsoft Foundry
+- Azure OpenAI
+- Amazon Web Services (AWS)
+- Docker and Kubernetes
+- MongoDB
+- CI/CD and Automated Deployment
+- Cloud-Based AI Infrastructure
 
 ---
 
-## Teaching and Mentorship
+## 🎓 Education
 
-My background includes classroom teaching, technical training, and supervising students involved in applied software projects. I am interested in helping students connect computing theory with practical work in AI, machine learning, software systems, and responsible technology.
+### PhD in Applied Artificial Intelligence — In Progress
 
----
+Alma Mater Europaea
 
-## Education
+**Research Focus:** Beyond English — The Next Frontier of Artificial Intelligence
 
-### PhD Researcher in Applied Artificial Intelligence
-
-Research interests include explainable AI, decision-support systems, responsible AI, and digital public services.
+Exploring trustworthy multilingual and agentic AI for low-resource and underrepresented languages.
 
 ### Master of Science in Artificial Intelligence
 
@@ -122,27 +184,57 @@ Research interests include explainable AI, decision-support systems, responsible
 
 ### Diploma in Computer Engineering
 
-President’s Honour List, Niagara College Canada
+President’s Honour List, Niagara College, Canada
 
 ---
 
-## Portfolio
+## 📚 Teaching and Mentorship
 
-Explore my additional AI and software-engineering work:
+My background includes classroom teaching, technical training, and mentoring students involved in applied software engineering projects.
 
-[AI Project Portfolio](https://github.com/AlemMekru/ai-portfolio)
-
----
-
-## Connect
-
-* Burnaby, British Columbia, Canada
-* [Email](mailto:azmekru@gmail.com)
-* [LinkedIn](https://www.linkedin.com/in/alemmekru/)
-* [GitHub](https://github.com/AlemMekru)
-
-**Open to opportunities in:** AI engineering, applied AI research, machine learning, LLM systems, software engineering, and post-secondary AI education.
+I am particularly interested in connecting academic research, computing theory, practical AI engineering, and responsible technology development.
 
 ---
 
-> Building practical AI systems that connect research, engineering, and real-world impact.
+## 🤝 Research Collaboration and Professional Opportunities
+
+I welcome opportunities to collaborate with universities, research institutions, technology companies, and international organizations working at the intersection of artificial intelligence, software engineering, and linguistic diversity.
+
+**Open to opportunities in:**
+
+- Senior Software Engineering
+- Applied AI and Agentic AI Engineering
+- Multilingual AI and NLP
+- LLM Engineering and Evaluation
+- AI Research and Research Engineering
+- Enterprise AI Systems
+- Post-Secondary Teaching and Research
+- International Research Collaboration
+
+---
+
+## 🌐 Languages
+
+English • French 
+
+---
+
+## 📂 Portfolio
+
+[Explore my AI and Software Engineering Portfolio](https://github.com/AlemMekru/ai-portfolio)
+
+---
+
+## 📫 Connect
+
+- 📍 Burnaby, British Columbia, Canada
+- [Email](mailto:azmekru@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/alemmekru/)
+- [GitHub](https://github.com/AlemMekru)
+- [Burnaby Digital Twin](https://burnabydigitaltwin.ca)
+
+---
+
+> Small Data. Big Voice. Beyond English.
+>
+> Engineering intelligence beyond linguistic boundaries.
